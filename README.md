@@ -36,7 +36,7 @@ Risk score = Likelihood (1-5) x Impact (1-5). Low 1-4, Medium 5-9, High 10-15, C
 
 | Deliverable | Contents | View in Browser | Editable Source |
 |---|---|---|---|
-| **01. AI Inventory & Risk Register** | Method, assumptions, inventory, 10 risks | [View PDF](./01_GulfCart_AI_Inventory_and_Risk_Register.pdf) | [Download .xlsx](./01_GulfCart_AI_Inventory_and_Risk_Register.xlsx) |
+| **01. AI Inventory & Risk Register** | Method, assumptions, inventory, 10 risks | [View PDF](./01_GulfCart_AI_Inventory_and_Risk_Register.pdf) | [Download .xlsx](./01_GulfCart_AI_Inventory_and_Risk_Register%20(1).xlsx) |
 | **02. UAE PDPL & ISO 42001 Gap Assessment** | Gap tables and 30-60-90 day roadmap | [View PDF](./02_UAE_PDPL_and_ISO42001_Gap_Assessment.pdf) | — |
 | **03. Third-Party AI Vendor Due Diligence** | 15 questions and a sample assessment | [View PDF](./03_Third_Party_AI_Vendor_Due_Diligence.pdf) | [Download .xlsx](./03_Third_Party_AI_Vendor_Due_Diligence.xlsx) |
 | **04. Executive Summary Deck** | 6-slide management summary | [View PDF](./04_Executive_Summary_Deck.pdf) | [Download .pptx](./04_Executive_Summary_Deck.pptx) |
