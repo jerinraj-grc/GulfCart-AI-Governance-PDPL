@@ -48,5 +48,5 @@ Risk score = Likelihood (1-5) x Impact (1-5). Low 1-4, Medium 5-9, High 10-15, C
 - DIFC, ADGM, sector rules, employment law and non-UAE laws are not assessed.
 - ISO control titles are summarised and have not been checked against licensed copies.
 
-**Author:** Jerin Raj T · [LinkedIn](https://linkedin.com)
+**Author:** Jerin Raj T · [LinkedIn](https://www.linkedin.com/in/jerin-raj-grc/)
 
